@@ -1,4 +1,4 @@
-作者 ：[Eric](https://github.com/linyihong-git)  编辑: [Edward](https://github.com/crazybber)
+作者 ：[Eric](https://github.com/linyihong-git)     编辑: [Edward](https://github.com/crazybber)
 
 一、实现简单准备
 
