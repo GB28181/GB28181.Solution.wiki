@@ -1,8 +1,8 @@
-作者 ：[Eric](https://github.com/linyihong-git)     编辑: [Edward](https://github.com/crazybber)
+作者 ：[Eric](https://github.com/linyihong-git)   |  编辑: [Edward](https://github.com/crazybber)
 
-一、实现简单准备
+## 一、实现简单准备
 
-1、下载(Git Clone)本项目https://github.com/GB28181/GB28181.Solution（develop分支)
+1、下载(git clone)本项目https://github.com/GB28181/GB28181.Solution（develop分支)
 
 2、流媒体测试服务器centos系统
 
@@ -14,9 +14,7 @@
 (附带wireshark使用过程中可能会发生的内存占用大，卡机的解决办法 https://blog.csdn.net/qq_16005627/article/details/105603395)
 
 
-
-
-二、实现步骤 
+## 二、实现步骤 
 
 1、打开GB28181.WinTool项目，配置 Config/gb28181.xml
     主要配置好以下几个
