@@ -9,7 +9,7 @@
 
 4、下载sip抓包工具 wireshark  下载地址：https://www.wireshark.org/#download
 (附带wireshark使用过程中可能会发生的内存占用大，卡机的解决办法 https://blog.csdn.net/qq_16005627/article/details/105603395)
-二、实现步骤 打开GB28181.WinTool项目 Config/gb28181.xml
+
 
 
 
@@ -40,7 +40,7 @@
 
 ![输入图片说明](https://images.gitee.com/uploads/images/2020/0426/194236_e90add24_1470486.png "屏幕截图.png")
 到这一步，推流成功了，我们打开srs的测试接口界面
-
+![输入图片说明](https://images.gitee.com/uploads/images/2020/0427/100102_b46dda0a_1470486.png "屏幕截图.png")
 http://ossrs.net/players/srs_gb28181.html
 输入srs服务器IP进行播放
 
