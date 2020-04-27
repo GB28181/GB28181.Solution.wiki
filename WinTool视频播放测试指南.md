@@ -26,7 +26,7 @@
 
 ![输入图片说明](https://images.gitee.com/uploads/images/2020/0426/195004_3cf5a4a6_1470486.png "屏幕截图.png")
 
-点直播放视频，在srs服务器上可以看到rtp流已经推上来，可以实现rmtp、webrtc（低延时实测2秒内）、flv、hls(m3u8)输出
+
 
 对应在摄像机的配置如下：
 
@@ -39,9 +39,16 @@
 ![输入图片说明](https://images.gitee.com/uploads/images/2020/0426/193612_ca278ee7_1470486.png "屏幕截图.png")
 
 ![输入图片说明](https://images.gitee.com/uploads/images/2020/0426/194236_e90add24_1470486.png "屏幕截图.png")
+
 到这一步，推流成功了，我们打开srs的测试接口界面
-![输入图片说明](https://images.gitee.com/uploads/images/2020/0427/100102_b46dda0a_1470486.png "屏幕截图.png")
 http://ossrs.net/players/srs_gb28181.html
 输入srs服务器IP进行播放
+
+![输入图片说明](https://images.gitee.com/uploads/images/2020/0427/095927_4225fe0a_1470486.png "屏幕截图.png")
+![输入图片说明](https://images.gitee.com/uploads/images/2020/0427/100102_b46dda0a_1470486.png "屏幕截图.png")
+可以实现rmtp、webrtc（低延时实测2秒内）、flv、hls(m3u8)输出
+
+
+
 
 author : Eric @ GB28181
