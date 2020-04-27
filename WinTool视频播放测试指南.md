@@ -1,3 +1,4 @@
+作者 ：[Eric](https://github.com/linyihong-git)  编辑: [Edward](https://github.com/crazybber)
 
 一、实现简单准备
 
@@ -50,4 +51,3 @@
 http://ossrs.net/players/srs_gb28181.html
 输入srs服务器IP进行播放
 
-作者 ：[Eric](https://github.com/linyihong-git)  编辑: [Edward](https://github.com/crazybber)
