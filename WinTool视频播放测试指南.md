@@ -27,7 +27,7 @@
 
 ![配置](https://raw.githubusercontent.com/GB28181/images/master/wiki/article-1/1.png "配置")
 
-![输入图片说明](https://images.gitee.com/uploads/images/2020/0426/195004_3cf5a4a6_1470486.png "屏幕截图.png")
+![修改端口](https://raw.githubusercontent.com/GB28181/images/master/wiki/article-1/2.png "修改端口")
 
 
 
