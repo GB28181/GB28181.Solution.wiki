@@ -2,7 +2,7 @@
 
 一、实现简单准备
 
-1、下载本项目开源https://github.com/GB28181/GB28181.Solution（develop分支)
+1、下载(Git Clone)本项目https://github.com/GB28181/GB28181.Solution（develop分支)
 
 2、流媒体测试服务器centos系统
 
