@@ -46,6 +46,7 @@
 
 到这一步，推流成功了，我们打开srs的测试接口界面
 ![输入图片说明](https://images.gitee.com/uploads/images/2020/0427/095927_4225fe0a_1470486.png "屏幕截图.png")
+![操作步骤](https://raw.githubusercontent.com/GB28181/images/master/wiki/article-1/8.png "操作步骤")
 ![输入图片说明](https://images.gitee.com/uploads/images/2020/0427/100102_b46dda0a_1470486.png "屏幕截图.png")
 可以实现rmtp、webrtc（低延时实测2秒内）、flv、hls(m3u8)输出
 
