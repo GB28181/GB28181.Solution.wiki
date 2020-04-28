@@ -84,7 +84,7 @@ auto_create_channel   on;//原来off改为on
 
 ![输入图片说明](https://images.gitee.com/uploads/images/2020/0426/193612_ca278ee7_1470486.png "屏幕截图.png")
 
-![输入图片说明](https://images.gitee.com/uploads/images/2020/0426/194236_e90add24_1470486.png "屏幕截图.png")
+![检查推流](https://raw.githubusercontent.com/GB28181/images/master/wiki/article-1/6.png "检查推流")
 
 5、到这一步，推流成功了，我们打开srs的测试http://ossrs.net/players/srs_gb28181.html 接口界面 ，可以实现rmtp、webrtc（低延时实测1秒内）、flv、hls(m3u8)输出，输入srs服务器IP进行播放
 
