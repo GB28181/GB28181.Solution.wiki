@@ -9,14 +9,14 @@
 
 如果你自己不清楚，建议选择GB28181-2014.
 
-### 3、 代码质量(框架问题、code警告、冗余code)好像存在不少问题？
+### 3、 代码质量(框架问题、code警告、冗余code)好像存在不少问题，功能也不全面？
 
-talk is cheap ,恭候你的improvements PR.
+Talking is cheap ,恭候你的improvements PR，我们需要你.
 
 ### 4、 我想参与贡献,但我是小白,我能怎么开始？
 
 贡献并非都是写代码,修改错别字,增加comments,完善FAQ,消除警告,修复代码文件编码格式都是贡献.
 
-### 5、有没有做onvif ?
+### 5、有没有onvif啥的 ?
 
 看一下我这个能不能帮到你：[onvif](https://github.com/use-go/onvif)(go版本的)
