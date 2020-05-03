@@ -25,14 +25,21 @@
 
 1、打开GB28181.WinTool项目，配置 Config/gb28181.xml
     主要配置好以下几个
-   <LocalID>34020000002000000001</LocalID>  SIP服务器ID
-   <LocalIP>127.0.0.1</LocalIP> 本机IP
-   <LocalPort>5061</LocalPort>  本机服务端口
+   <LocalID>34020000002000000001</LoclID>SIP服务器ID 34020000002000000001
+
+<LocalIP>127.0.0.1</LocalIP>本机IP 127.0.0.1 （或我本机IP192.168.197.108)
+
+<LocalPort>5061</LocalPort>本机服务端口 5061
+
+ <RemotePort>5060</RemotePort>设备端口
+
+<MediaIP>47.115.1.118</MediaIP>流媒体服务器地址(srs)
+
+<MediaPort>9000</MediaPort>流媒体服务器端口(srs)
 
 
-![配置](https://raw.githubusercontent.com/GB28181/images/master/wiki/article-1/1.png "配置")
 
-![修改端口](https://raw.githubusercontent.com/GB28181/images/master/wiki/article-1/2.png "修改端口")
+![输入图片说明](https://img-blog.csdnimg.cn/20200503122352402.png?x-oss-process=image/watermark,type_ZmFuZ3poZW5naGVpdGk,shadow_10,text_aHR0cHM6Ly9ibG9nLmNzZG4ubmV0L3FxXzE2MDA1NjI3,size_16,color_FFFFFF,t_70 "屏幕截图.png")
 
 
 
