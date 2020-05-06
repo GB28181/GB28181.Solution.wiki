@@ -33,4 +33,5 @@ Talking is cheap ,恭候你的improvements PR，我们需要你.
 srs在安装时没用develop分支，因为develop在make时报错了，用了feature/gb28181分支成功了，但是推流出现异常。
 ![推流异常](https://github.com/GB28181/images/blob/master/media/image.png)
 
-设置低一点视频质量
+设置低一点视频质量，比如：
+![视频质量设置](https://github.com/GB28181/images/blob/master/media/streamconfig.png)
