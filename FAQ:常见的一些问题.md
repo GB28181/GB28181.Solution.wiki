@@ -29,4 +29,6 @@ Talking is cheap ,恭候你的improvements PR，我们需要你.
 
 看一下我这个能不能帮到你：[onvif](https://github.com/use-go/onvif)(go版本的)
 
-### 6,
+### 6,推流到srs时出现这个异常，请问下这是什么问题？
+
+![推流异常](https://github.com/GB28181/images/blob/master/media/image.png)
