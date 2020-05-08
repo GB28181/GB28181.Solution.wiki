@@ -39,3 +39,5 @@ srs在安装时没用develop分支，因为develop在make时报错了，用了fe
 
 设置低一点视频质量，比如：
 ![视频质量设置](https://github.com/GB28181/images/blob/master/media/streamconfig.png)
+
+可以进一步看一下这篇文章 [使用WinTool推流到SRS并通过VLC观看](./使用WinTool推流到SRS并通过VLC观看)
