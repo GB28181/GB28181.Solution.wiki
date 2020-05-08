@@ -1,3 +1,5 @@
+作者： 夜色   |  编辑: [Edward](https://github.com/crazybber)
+
 将直播流推到SRS服务器并利用VLC观看
 
 1.安装srs
