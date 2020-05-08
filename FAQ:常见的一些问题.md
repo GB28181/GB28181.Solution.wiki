@@ -34,10 +34,13 @@ Talking is cheap ,恭候你的improvements PR，我们需要你.
 看代码吧：[SSRC-in-RTPSession](https://github.com/GB28181/GB28181.Solution/blob/develop/sipsorcery/sipsorcery/net/RTP/RTPSession.cs)
 
 ### 7 推流到srs时出现这个异常，请问下这是什么问题？
+
 srs在安装时没用develop分支，因为develop在make时报错了，用了feature/gb28181分支成功了，但是推流出现异常。
+
 ![推流异常](https://github.com/GB28181/images/blob/master/media/image.png)
 
 设置低一点视频质量，比如：
+
 ![视频质量设置](https://github.com/GB28181/images/blob/master/media/streamconfig.png)
 
 可以进一步看一下这篇文章 [使用WinTool推流到SRS并通过VLC观看](./使用WinTool推流到SRS并通过VLC观看)
