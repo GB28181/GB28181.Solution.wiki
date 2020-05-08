@@ -16,7 +16,7 @@ vi conf/push.gb28181.conf
 2.1 将host $CANDIDATE 改为 SRS 主机IP
 2.2 将auto_create_channel off;改为auto_create_channel on;
 2.3 保存文件退出
-
+![修改配置文件](https://github.com/GB28181/images/blob/master/wiki/article-2/article-21.png "修改配置文件")
 3.启动SRS
 ./objs/srs -c conf/push.gb28181.conf 
 成功画面
