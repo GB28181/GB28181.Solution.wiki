@@ -17,3 +17,6 @@
 + [WinTool视频播放测试指南](./WinTool视频播放测试指南)    -----> 一个可用的参考，并非只有这一种玩法
 + [GB28181.Solution的模块说明](./模块关系说明)
 + [用WinTool推流到SRS并通过VLC观看](./使用WinTool推流到SRS并通过VLC观看)
+
+## 资源大全
+[Awesome-GB28181](https://github.com/GB28181/Awesome)
