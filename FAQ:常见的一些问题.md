@@ -13,9 +13,12 @@
   + 一个grpc的服务端口：在 `GB28181.Server\appsettings.json`中.
   + 一个sip的监听端口: 在 `GB28181.Server\Config\gb28181.xml`中.
 
-### 2、 协议版本选择哪个比较好？
 
-如果你自己不清楚，建议选择GB28181-2014.
+### 2 请问下GB28181.Server工程启动后报这个错误，是什么问题？？
+
+![report-error](https://github.com/GB28181/images/blob/master/wiki/faq/report-error.png)
+
+这是一个架构上考量，GB收到设备状态后，默认会向nats 消息队列发布设备状态，由于你没有部署并配置这个服务，所以相关服务流程会报错。
 
 ### 3、 代码质量(框架问题、code警告、冗余code)好像存在不少问题，功能也不全面？
 
@@ -45,9 +48,6 @@ srs在安装时没用develop分支，因为develop在make时报错了，用了fe
 
 可以进一步看一下这篇文章 [使用WinTool推流到SRS并通过VLC观看](./使用WinTool推流到SRS并通过VLC观看)
 
-### 7 请问下GB28181.Server工程启动后报这个错误，是什么问题？？
+### 8、 协议版本选择哪个比较好？
 
-![report-error](https://github.com/GB28181/images/blob/master/wiki/faq/report-error.png)
-
-这是一个架构上考量，GB收到设备状态后，默认会向nats 消息队列发布设备状态，由于你没有部署并配置这个服务，所以相关服务流程会报错。
-
+如果你自己不清楚，建议选择GB28181-2014.
