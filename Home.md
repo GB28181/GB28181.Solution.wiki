@@ -19,4 +19,5 @@
 + [用WinTool推流到SRS并通过VLC观看](./使用WinTool推流到SRS并通过VLC观看)
 
 ## 资源大全
-[Awesome-GB28181](https://github.com/GB28181/Awesome)
+
+[Awesome-GB28181](https://gb28181.github.io/Awesome)
