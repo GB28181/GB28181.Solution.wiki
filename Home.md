@@ -20,5 +20,5 @@
 
 ## 资源大全
 
-[Awesome-GB28181 仓库](https://gb28181.github.io/Awesome)
+[Awesome-GB28181 仓库](https://github.com/GB28181/Awesome)
 [Awesome-GB28181资源页面](https://gb28181.github.io/Awesome)
