@@ -87,7 +87,7 @@ auto_create_channel   on;//原来off改为on
 
 4、然后启动项目GB28181.WinTool 
 
-![配置文件](https://github.com/GB28181/images/blob/master/wiki/article-1/4-0.png.png?raw=true)
+![配置文件](https://github.com/GB28181/images/blob/master/wiki/article-1/4-0.png?raw=true)
 
 ![输入图片说明](https://images.gitee.com/uploads/images/2020/0426/193530_c780b090_1470486.png "屏幕截图.png")
 
