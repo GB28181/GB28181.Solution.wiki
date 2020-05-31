@@ -11,11 +11,10 @@
 
 ### 1、服务起不来，出现了端口冲突？
 
-端口冲突的记得看三个地方:
-  + 一个grpc的服务端口：在 `GB28181.Server\appsettings.json`中.
-  + 一个sip的监听端口: 在 `GB28181.Server\Config\gb28181.xml`中.
-  + 地球人都知道的VS调试模式下的配置：在 `GB28181.Server\Properties\launchSettings.json`中.
-
+端口冲突的记得看3个地方:
+  + 一个GB18181的sip协议监听端口: 在 `GB28181.Server\Config\gb28181.xml`中.
+  + 启动配置(包含grpc监听端口)：在 `GB28181.Server\Properties\launchSettings.json`中.
+  + 如果你用了appsetting：其位置在 `GB28181.Server\appsettings.json`中.
 
 ### 2 请问下GB28181.Server工程启动后报这个错误，是什么问题？？
 
