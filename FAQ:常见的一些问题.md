@@ -57,3 +57,10 @@ srs在安装时没用develop分支，因为develop在make时报错了，用了fe
 ### 9、为什么wintool 看不到设计器界面？
 
  你的vs2019至少要升级要16.6吧.
+
+### 10、启动报错，说kestrel 不能启动？
+
+![unable-start-kestrel-https](https://github.com/GB28181/images/blob/master/wiki/faq/unable-start-kestrel-https.png)
+
+看这里吧，刚好有朋友提了issue. https://github.com/GB28181/GB28181.Solution/issues/12
+
