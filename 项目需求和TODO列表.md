@@ -14,7 +14,7 @@
   + [x] 剥离删除DNS组件,直接使用sipsorcery项目的原始功能.
   + [ ] [WIP] 为GB28181信令，增加REST API.
 
-+ GB28181协议/SIP信令
++ GB28181信令与控制
   + [x] 对接GB28181设备,实现基本的设备控制(暂不含双向语音和巡航等功能)
     + [x] Device Registering And management
     + [x] Device Controlling Service such as :PTZ
@@ -25,6 +25,7 @@
   + [x] 对接GB28181平台，实现完整的平台级联控制。
   + [x] 缓存注册上来的的设备信息
   + [ ] 缓存注册到上来的平台信息，待进一步测试
+  + [ ] 使用appsetting.json统一配置平台信息。
 
 + Streaming [Golang] [以【[monibuca](https://github.com/langhuihui/monibuca)】为基础]
   + [x] 修复视频测试工具(WinTool)
@@ -43,7 +44,7 @@
   + [ ] 增加单独的GRPC服务承载Streaming
   + [ ] 提供流的接收和转发能力
 
-## 如果觉得上面，比较难，那，先来一起改warning吧!
+## 如果觉得上面，比较难，欢迎先来一起改warning!
 
 目前的warnings 主要有以下几类：
 
