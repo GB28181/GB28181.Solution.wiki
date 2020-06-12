@@ -1,7 +1,7 @@
 作者 ：[Eric](https://github.com/linyihong-git)   |  编辑: [Edward](https://github.com/crazybber)
 
 本文的其他链接：[CSDN：(GB28181.Solution)+流媒体测试教程](https://blog.csdn.net/qq_16005627/article/details/105714572)
- | [WinTool视频播放测试指南](https://gitee.com/openstd/GB28181.Solution/wikis/pages?sort_id=2158306&doc_id=654761)
+ | [WinTool视频播放测试指南](https://gitee.com/GB28181/GB28181.Solution/wikis/pages?sort_id=2158306&doc_id=654761)
 
 ## 一、实现简单准备(本文基于Window调试,以后可以部署到linux)
 
